@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Toko Ayam Geprek Mantap</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff7f0;
+      color: #333;
+    }
+
+    header {
+      background: #d62828;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #f77f00;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+      background: url("https://images.unsplash.com/photo-1604908177522-429c1f1c3b4b") center/cover;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .menu {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .menu h2 {
+      margin-bottom: 30px;
+    }
+
+    .menu-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      width: 250px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .price {
+      color: #d62828;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    button {
+      background: #f77f00;
+      border: none;
+      padding: 10px 15px;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #d62828;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media(max-width:600px){
+      .hero h1{
+        font-size:28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🔥 Ayam Geprek Mantap 🔥</h1>
+  <p>Pedasnya Bikin Nagih!</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Menu</a>
+  <a href="#">Promo</a>
+  <a href="#">Kontak</a>
+</nav>
+
+<section class="hero">
+  <h1>Selamat Datang!</h1>
+  <p>Ayam geprek crispy + sambal level bebas!</p>
+</section>
+
+<section class="menu">
+  <h2>Menu Favorit</h2>
+
+  <div class="menu-container">
+
+    <div class="card">
+      <h3>Ayam Geprek Original</h3>
+      <p>Ayam crispy + sambal bawang</p>
+      <div class="price">Rp15.000</div>
+      <button>Pesan</button>
+    </div>
+
+    <div class="card">
+      <h3>Geprek Mozarella</h3>
+      <p>Ayam + lelehan keju mozarella</p>
+      <div class="price">Rp22.000</div>
+      <button>Pesan</button>
+    </div>
+
+    <div class="card">
+      <h3>Geprek Level 10</h3>
+      <p>Super pedas khusus pecinta tantangan</p>
+      <div class="price">Rp18.000</div>
+      <button>Pesan</button>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Ayam Geprek Mantap | WhatsApp: 0812-xxxx-xxxx</p>
+</footer>
+
+</body>
+</html>
